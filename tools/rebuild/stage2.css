@@ -1,0 +1,15 @@
+/* The new controls use the original type scale, borders and accent palette. */
+.toolbar{align-items:end}.toolbar .searchbox{flex:1 1 230px}.catalog-control{display:grid;gap:3px;min-width:0;color:var(--ink2);font-size:11px;font-weight:800}
+.catalog-control span{padding-left:3px}.catalog-control select{max-width:100%;width:100%}
+.fav-total{color:var(--amberD)}button.fav-info{text-align:left;color:inherit}
+.sel-cmp[aria-pressed=true]{border-color:var(--blue);background:var(--info-bg);color:var(--blue)}
+.contact-tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.contact-tools .ic{width:16px;height:16px}
+.clipboard-copy-area{position:fixed;width:1px;height:1px;left:4px;top:4px;opacity:0;pointer-events:none}
+.more-link,.fav-info,.cbtn{cursor:pointer}
+@media(min-width:861px){.toolbar .catalog-control{flex:0 1 160px}.toolbar select{min-width:0}}
+@media(max-width:520px){
+ .toolbar .catalog-control select,.toolbar>select{font-size:12px;padding-left:6px;padding-right:3px}
+ .fav-info b{white-space:normal}.favitem .fav-ctl{width:100%;justify-content:flex-end}
+ .drawer .btn,.toolbar .btn{white-space:normal}
+}
+@media(prefers-reduced-motion:reduce){html:focus-within{scroll-behavior:auto}}

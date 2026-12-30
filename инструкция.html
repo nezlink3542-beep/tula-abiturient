@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Как открыть каталог вузов и колледжей Тульской области без сервера и как обновить локальную базу.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1730'/%3E%3Cpath d='M32 10l5.4 12.6L50 28l-12.6 5.4L32 46l-5.4-12.6L14 28l12.6-5.4z' fill='%23F6A21E'/%3E%3Ccircle cx='32' cy='28' r='4' fill='%230F1730'/%3E%3C/svg%3E">
+<title>Поступай в Тульской области — Инструкция по запуску</title>
+<style>
+@page { size: A4; margin: 1.8cm 1.6cm; }
+body { font-family: 'Segoe UI', Calibri, Arial, sans-serif; font-size: 11pt; color: #1c2b3a; line-height: 1.55; }
+h1 { font-size: 26pt; color: #ffffff; margin: 0; letter-spacing: -0.5pt; }
+h2 { font-size: 15pt; color: #0E2233; margin: 22pt 0 8pt 0; border-bottom: 2pt solid #FFB020; padding-bottom: 4pt; }
+h3 { font-size: 12pt; color: #0E2233; margin: 0 0 4pt 0; }
+p  { margin: 6pt 0; }
+table { border-collapse: collapse; width: 100%; }
+.code { font-family: Consolas, 'Courier New', monospace; font-size: 10.5pt; color: #F4EDE1; }
+.small { font-size: 9pt; color: #6b7c8c; }
+.tag { font-size: 8.5pt; font-weight: bold; letter-spacing: 1pt; color: #C07200; }
+td { vertical-align: top; }
+</style>
+<style>body{margin:0 auto;max-width:64rem;padding:clamp(10px,3vw,34px);box-sizing:border-box;overflow-wrap:anywhere}*,*:before,*:after{box-sizing:border-box}.guide-nav{margin:0 0 1rem}.guide-nav a{color:#2456a2;font-weight:bold}table{max-width:100%}@media(max-width:590px){body{font-size:11pt}h1{font-size:22pt}td,th{padding:5px!important;min-width:0}table{table-layout:fixed}img,svg{max-width:100%}}</style>
+<style id="guide-narrow">@media(max-width:650px){main table{margin-left:0!important;margin-right:0!important;width:100%!important;table-layout:fixed}main p,.code{overflow-wrap:anywhere}}</style></head>
+<body>
+<nav class="guide-nav" aria-label="Навигация"><a href="index.html#catalog">← В каталог программ</a></nav>
+<main>
+
+<!-- ШАПКА -->
+<table cellpadding="0" cellspacing="0"><tr>
+  <td bgcolor="#0E2233" style="background:#0E2233; padding:22pt 20pt;">
+    <p style="margin:0; font-size:9pt; letter-spacing:2pt; color:#FFB020; font-weight:bold;">НАВИГАТОР АБИТУРИЕНТА · СПРАВОЧНИК ИСТОЧНИКОВ</p>
+    <h1>Поступай в <span style="color:#FFB020;">Тульской области</span></h1>
+    <p style="margin:6pt 0 0 0; color:#8FA6B8; font-size:12pt;">Инструкция по запуску сайта на компьютере</p>
+  </td>
+</tr></table>
+<table cellpadding="0" cellspacing="0"><tr><td bgcolor="#FFB020" style="background:#FFB020; height:4pt; font-size:1pt;">&nbsp;</td></tr></table>
+
+<p class="small" style="margin-top:8pt;">Дата: 30.12.2026 &nbsp;·&nbsp; Система: Windows &nbsp;·&nbsp; Требуется: Python 3.10+</p>
+
+<!-- СПОСОБ 0 -->
+<h2>Способ 0 — запуск в один клик (рекомендуется)</h2>
+<p>Самый простой вариант: дважды кликни по файлу <b>start_site.bat</b> в папке с сайтом. Ничего вводить вручную не нужно — окно откроется и закроется само, когда сервер остановится.</p>
+<p>Что делает <b>start_site.bat</b>:</p>
+<ul>
+  <li>проверяет, не запущен ли сервер на порту <b>8000</b>; если уже запущен — просто открывает сайт в браузере;</li>
+  <li>активирует виртуальное окружение <b>.venv</b> или <b>venv</b>, если оно есть в папке проекта;</li>
+  <li>проверяет наличие библиотек <b>httpx, beautifulsoup4, pypdf, pdfplumber</b> и при их отсутствии <b>автоматически устанавливает зависимости</b> командой <span style="font-family:Consolas; color:#C07200;">python -m pip install -r requirements.txt</span>;</li>
+  <li>запускает локальный сервер <b>serve.py</b> на порту 8000 и открывает в браузере <b><span style="color:#2456D6;">http://localhost:8000</span></b>.</li>
+</ul>
+<p>Поскольку сайт обслуживает <b>serve.py</b>, кнопка <b>«🔄 Обновить базу с сайтов»</b> работает сразу: она запускает сбор свежих данных, а после успешного обновления сохраняет новый <b>programs.json</b> и обновляет офлайн-снимок каталога. Чтобы остановить сервер — закрой окно или нажми <b>Ctrl + C</b>.</p>
+<table cellpadding="9" cellspacing="0" style="margin:10pt 0 0 0; width:100%;"><tr>
+  <td bgcolor="#EEF6E6" style="background:#EEF6E6; border-left:4pt solid #4C8A00;">
+    <p style="margin:0; font-size:10pt;"><b>Нужен только Python 3.10+</b> (при установке отметь «Add Python to PATH»). Остальные библиотеки <b>start_site.bat</b> поставит сам при первом запуске.</p>
+  </td>
+</tr></table>
+
+<!-- ФАЙЛЫ -->
+<h2>1. Что должно лежать в папке</h2>
+<table cellpadding="7" cellspacing="0" border="1" style="border:1pt solid #E2D3B8;">
+<tr bgcolor="#0E2233" style="background:#0E2233;">
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;">Файл</td>
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;">Назначение</td>
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;">Обязателен</td>
+</tr>
+<tr bgcolor="#FFFDF7"><td><b>index.html</b></td><td>Сам сайт (весь интерфейс)</td><td style="color:#4C8A00;"><b>✓ да</b></td></tr>
+<tr bgcolor="#F7F3EA"><td><b>programs.json</b></td><td>База: активный каталог программ и проверяемые источники</td><td style="color:#4C8A00;"><b>✓ да</b></td></tr>
+<tr><td><b>assets/</b></td><td>Стили, шрифты, JavaScript и полная офлайн-копия каталога</td><td><b>✓ да</b></td></tr>
+<tr><td>server.py</td><td>Отдельный исходный API на FastAPI. Для просмотра сайта не нужен.</td><td>дополнительно</td></tr>
+<tr><td><b>start_site.bat</b></td><td>Запуск в один клик: установка зависимостей, сервер и открытие сайта</td><td style="color:#4C8A00;"><b>✓ для способа 0</b></td></tr>
+<tr bgcolor="#FFFDF7"><td>serve.py</td><td>Локальный сервер и кнопка «Обновить базу»</td><td>для способов 0 и 2</td></tr>
+<tr bgcolor="#F7F3EA"><td>scraper.py</td><td>Сборщик данных с сайтов вузов</td><td>для обновления базы</td></tr>
+<tr bgcolor="#FFFDF7"><td>fix_data.py</td><td>Разовая чистка базы данных</td><td>для обновления базы</td></tr>
+<tr bgcolor="#F7F3EA"><td>requirements.txt</td><td>Список библиотек для обновления базы</td><td>для способов 0 и 2</td></tr>
+</table>
+
+<!-- СПОСОБ 1 -->
+<h2>2. Способ 1 — быстрый запуск</h2>
+<p>Ничего устанавливать не нужно, кроме Python. Работает сразу.</p>
+
+<table cellpadding="0" cellspacing="0" style="margin-top:10pt;"><tr>
+  <td bgcolor="#FFB020" width="34" style="background:#FFB020; text-align:center; padding:10pt 0;">
+    <span style="font-size:18pt; font-weight:bold; color:#0E2233;">1</span></td>
+  <td style="padding:6pt 0 6pt 12pt;">
+    <h3>Открой CMD прямо в папке с сайтом</h3>
+    <p style="margin:2pt 0;">Проводник → зайди в папку с <b>index.html</b> → кликни по <b>адресной строке</b> сверху → напиши <b>cmd</b> → нажми <b>Enter</b>.</p>
+  </td>
+</tr></table>
+
+<table cellpadding="9" cellspacing="0" style="margin:6pt 0 12pt 46pt; width:90%;"><tr>
+  <td bgcolor="#FFF4DC" style="background:#FFF4DC; border-left:4pt solid #FFB020;">
+    <p style="margin:0; font-size:10pt;"><b>Другие способы:</b> Shift + правый клик по пустому месту в папке → «Открыть в терминале».<br>
+    Или в обычном cmd: <span style="font-family:Consolas; color:#C07200;">cd /d "C:\путь\к\папке\сайта"</span></p>
+  </td>
+</tr></table>
+
+<table cellpadding="0" cellspacing="0"><tr>
+  <td bgcolor="#FFB020" width="34" style="background:#FFB020; text-align:center; padding:10pt 0;">
+    <span style="font-size:18pt; font-weight:bold; color:#0E2233;">2</span></td>
+  <td style="padding:6pt 0 6pt 12pt;">
+    <h3>Введи команду и нажми Enter</h3>
+  </td>
+</tr></table>
+<table cellpadding="10" cellspacing="0" style="margin:4pt 0 12pt 46pt; width:90%;"><tr>
+  <td bgcolor="#0E2233" style="background:#0E2233;"><span class="code">python -m http.server 8000 --bind 127.0.0.1</span></td>
+</tr></table>
+
+<table cellpadding="0" cellspacing="0"><tr>
+  <td bgcolor="#FFB020" width="34" style="background:#FFB020; text-align:center; padding:10pt 0;">
+    <span style="font-size:18pt; font-weight:bold; color:#0E2233;">3</span></td>
+  <td style="padding:6pt 0 6pt 12pt;">
+    <h3>Открой в браузере</h3>
+    <p style="margin:2pt 0; font-size:13pt;"><b><span style="color:#2456D6;">http://localhost:8000</span></b></p>
+  </td>
+</tr></table>
+
+<table cellpadding="9" cellspacing="0" style="margin:12pt 0 0 46pt; width:90%;"><tr>
+  <td bgcolor="#EEF6E6" style="background:#EEF6E6; border-left:4pt solid #4C8A00;">
+    <p style="margin:0; font-size:10pt;"><b>Готово.</b> Сайт работает. Чтобы остановить сервер — нажми <b>Ctrl + C</b> в окне CMD.</p>
+  </td>
+</tr></table>
+
+<!-- СПОСОБ 2 -->
+<h2>3. Способ 2 — полная версия</h2>
+<p>Нужна, если хочешь, чтобы работала кнопка <b>«🔄 Обновить базу с сайтов»</b>. Сохрани исходную структуру папок архива. Для обновления используется serve.py, а для просмотра Python не нужен. CMD открой так же, как в шаге 1.</p>
+
+<table cellpadding="10" cellspacing="0" style="margin-top:8pt;"><tr>
+  <td bgcolor="#0E2233" style="background:#0E2233;">
+    <span class="code">python -m pip install -r requirements.txt<br>
+    
+    python serve.py</span>
+  </td>
+</tr></table>
+
+<p>Затем открой <b><span style="color:#2456D6;">http://localhost:8000</span></b></p>
+
+<!-- ОШИБКИ -->
+<h2>4. Если что-то пошло не так</h2>
+<table cellpadding="7" cellspacing="0" border="1" style="border:1pt solid #E2D3B8;">
+<tr bgcolor="#0E2233" style="background:#0E2233;">
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;" width="32%">Что видишь</td>
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;" width="30%">Причина</td>
+  <td style="color:#ffffff; font-weight:bold; font-size:10pt;">Решение</td>
+</tr>
+<tr bgcolor="#FFFDF7">
+  <td><b>«python не является внутренней командой»</b></td>
+  <td>Python не установлен или не в PATH</td>
+  <td>Скачай с python.org, при установке поставь галочку <b>«Add Python to PATH»</b>, перезапусти CMD</td>
+</tr>
+<tr bgcolor="#F7F3EA">
+  <td><b>Страница 404 / Not Found</b></td>
+  <td>CMD открыт не в той папке</td>
+  <td>Введи <span style="font-family:Consolas;">dir</span> — в списке должен быть <b>index.html</b></td>
+</tr>
+<tr bgcolor="#FFFDF7">
+  <td><b>SyntaxError</b> на строке «ИСПРАВЛЕНО…»</td>
+  <td>Запущены старые версии файлов</td>
+  <td>Замени <b>scraper.py</b> и <b>server.py</b> на исправленные версии целиком</td>
+</tr>
+<tr bgcolor="#F7F3EA">
+  <td><b>No module named 'fix_data'</b></td>
+  <td>Нет файла fix_data.py</td>
+  <td>Создай его рядом с остальными файлами</td>
+</tr>
+<tr bgcolor="#FFFDF7">
+  <td><b>No module named 'httpx'</b></td>
+  <td>Не установлены библиотеки</td>
+  <td>Выполни команду <span style="font-family:Consolas;">pip install</span> из способа 2</td>
+</tr>
+<tr bgcolor="#F7F3EA">
+  <td><b>Порт 8000 уже занят</b></td>
+  <td>Сервер уже запущен в другом окне</td>
+  <td>Закрой старое окно CMD или используй порт <span style="font-family:Consolas;">8001</span></td>
+</tr>
+</table>
+
+<!-- ПРИМЕЧАНИЕ -->
+<table cellpadding="11" cellspacing="0" style="margin-top:18pt;"><tr>
+  <td bgcolor="#EAF0FB" style="background:#EAF0FB; border-left:4pt solid #2456D6;">
+    <p style="margin:0;"><b>💡 Совсем без сервера.</b> Просто двойной клик по <b>index.html</b> — сайт откроется с полным сохранённым каталогом. Кнопка обновления базы в этом режиме работать не будет.</p>
+  </td>
+</tr></table>
+
+<p class="small" style="margin-top:20pt; border-top:1pt solid #E2D3B8; padding-top:8pt;">
+Поступай в Тульской области · Навигатор абитуриента · Инструкция по запуску · 30.12.2026
+</p>
+
+<section id="usage"><h2>5. Как выбрать программу</h2>
+<p>Открой <a href="index.html#catalog">каталог</a>. Начни вводить название, код или учебное заведение. Тип учреждения, предмет ЕГЭ, город и параметры в «Подборе» можно сочетать. Предметы показаны по данным программ высшего образования; для СПО в каталоге используется аттестат. Крестик у метки снимает только один фильтр.</p>
+<p>Звезда добавляет программу в <a href="index.html#favorites">«Мои выбранные варианты»</a>. Кнопка ⇄ отмечает до трёх программ; для сравнения нужны хотя бы две. Выбор сохраняется только в этом браузере и для этого адреса сайта. Не перемещай папку, если открываешь страницу двойным щелчком. При запрете хранилища браузером выбор действует только в этом сеансе.</p>
+<p>Нажми «Подробнее», затем «Скопировать адрес» или «Скопировать контакты». Если браузер не позволит копирование, выдели текст в карточке вручную. Окно закрывается крестиком, щелчком по фону или Escape. На узком экране разделы находятся в меню; стрелка «Наверх» появляется после прокрутки.</p><p>Сборщик сам обновляет офлайн-снимок. Если вручную заменяешь или очищаешь programs.json, запусти <code>python tools/sync_snapshot.py</code>, чтобы та же версия открывалась двойным щелчком. При просмотре через HTTP каталог читает programs.json напрямую.</p></section>
+<section><h2>6. Проверка цифр и обновление</h2>
+<p>«Подробнее» → «Официальные источники» открывает страницу программы или приёмной комиссии, статистику/приказы (если найдены) и сайт учреждения. В списке по формам и профилям год ведёт к документу; для PDF указана страница, если удалось её определить.</p>
+<p>План и рубли за учебный год привязаны к кампании, проходные баллы — к предшествующему набору. Порог допуска по одному предмету, средний балл зачисленных и свободные места для перевода не подменяют эти показатели. Скан, закрытый раздел, неоднозначная строка или противоречие дают «уточняется», а не ноль. Если группа прямо не названа, программа не получает её показатель как общий.</p>
+<p><b>Обновление:</b> из папки сайта выполните <code>python -m pip install -r requirements.txt</code> (httpx, beautifulsoup4, pypdf, pdfplumber). Запустите <code>python serve.py</code> или выполните сбор вручную, например: <code>python scraper.py --year 2026</code>. Без параметра используется текущий календарный год. Новый снимок сохраняется после успешного завершения, для следующего сезона требуется новый опрос. Возможны несколько минут ожидания.</p>
+<p><b>После ручной правки:</b> <code>python fix_data.py</code>, затем <code>python tools/sync_snapshot.py</code>. Исходный каталог до миграции: <code>data/catalogue-before-migration.json</code>. Журнал обращений и ограничений: <code>data/source-audit.json</code>. Номера страниц и годы проверок доступны и без подключения.</p>
+<p><b>Проверка разработчика:</b> установите Node.js, Chromium и <code>python -m pip install -r requirements-qa.txt</code>. Выполните <code>python -m unittest discover -s tests</code> и <code>python tools/check_site.py --browser /путь/к/chromium</code>. В Windows укажите путь к chrome.exe или msedge.exe. Для обычного просмотра эти зависимости не нужны.</p>
+</section></main>
+</body>
+</html>

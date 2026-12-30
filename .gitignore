@@ -1,0 +1,15 @@
+# Python caches
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Archives
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db

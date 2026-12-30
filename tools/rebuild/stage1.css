@@ -1,0 +1,28 @@
+
+/* Usability fixes without changing the original colour tokens or card design. */
+.skip-link{position:fixed;top:.6rem;left:.6rem;transform:translateY(-180%);z-index:999;background:var(--paper);color:var(--navy);padding:.75rem 1rem;border-radius:.6rem}
+.skip-link:focus{transform:none}
+.guide-link{padding-block:12px}.guide-link a{color:var(--amber2);text-decoration:underline;text-underline-offset:.2em}
+[hidden]{display:none!important}
+.grid>*,.map-layout>*,.charts>*,.about-grid>*,.toolbar>*,.favitem>*,.f-grid>*,.facts>*,.kpis>*,.c-stats>*,.hero>*{min-width:0}
+.card,.f-field,.searchbox input,.brand,.seg,.wrap,.dr-body{min-width:0}
+.c-title,.city-panel,.fact,.favitem,.c-inst,#drawerTitle,.dr-body,.cmp-diff,.hc-title{overflow-wrap:anywhere}
+.toolbar select,.f-field select{max-width:100%}
+#mmenu{max-height:calc(100dvh - var(--nav-h));overflow:auto;overscroll-behavior:contain}
+#drawer{max-height:100dvh}
+@media(max-width:860px){
+  .toolbar{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+  .toolbar .searchbox,.toolbar #meta{grid-column:1/-1}
+  .toolbar select,.toolbar .searchbox{min-width:0;width:100%}
+  .map-layout,.charts,.about-grid,.grid,.gpa-wrap,.kpis,.traj-grid{grid-template-columns:minmax(0,1fr)}
+  .map-card,.chart{min-width:0}.dr-foot{flex-wrap:wrap}
+}
+@media(max-width:520px){
+  .seg{flex-wrap:wrap}.seg button{flex:1 1 auto}
+  .f-grid{grid-template-columns:minmax(0,1fr)}.hero-ctas,.sumline,.step-actions{flex-wrap:wrap}
+  .favitem{flex-wrap:wrap;gap:8px}.fav-ctl{margin-left:auto;flex-wrap:wrap}.fav-main{flex:1 1 55%}
+  #tray{bottom:max(6px,env(safe-area-inset-bottom));gap:5px;padding:8px}
+  #trayChips{order:4;flex-wrap:nowrap;overflow:auto;width:100%;scrollbar-width:thin}
+  #trayChips>*{flex:none;max-width:80vw}.dr-foot .btn{white-space:normal}
+  .hstats{grid-template-columns:repeat(2,minmax(0,1fr))}
+}

@@ -1,0 +1,19 @@
+/* verified-release-layout */
+.fav-actions{flex-wrap:wrap;max-width:100%}
+.f-field .field-label{display:block;font-weight:800;color:var(--ink2);font-size:12px}
+button:focus-visible,a:focus-visible,[role=button]:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+#drawerClose:focus-visible,#cmpClose:focus-visible,#burger:focus-visible{outline-color:var(--amber2)}
+.hero h1,.sec-head h2,.step-head h3,.fav-head h2,.dr-sec h4,.upd-head b,.sumline{overflow-wrap:anywhere}
+#toasts{pointer-events:none}#toasts button{pointer-events:auto}
+#cmpModal .cmp-scroll,.map-scroll{overscroll-behavior-inline:contain}
+@media(max-width:860px){
+ .hero-grid,.hero-grid>*,.fav-head,.fav-head .sec-head,.nav-inner{min-width:0}
+ #toasts{bottom:auto;top:calc(var(--nav-h) + 6px);left:8px;max-width:min(92vw,390px)}
+}
+@media(max-width:520px){
+ .hero h1{font-size:clamp(28px,8.4vw,35px)}
+ .sec-head h2,.fav-head h2{font-size:clamp(24px,7vw,34px)}
+ .fav-actions{gap:6px}.f-grid select{min-width:0}
+ .hero .hcw,.hero .hero-card{max-width:100%}
+ .dr-foot{padding:10px 12px}
+}

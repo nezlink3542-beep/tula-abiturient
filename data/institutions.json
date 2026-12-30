@@ -1,0 +1,815 @@
+[
+  {
+    "shortInst": "ТулГУ",
+    "institution": "Тульский государственный университет",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, пр. Ленина, д. 92",
+    "dormitory": "Есть (студенческий городок)",
+    "contacts": "Приёмная комиссия: пр. Ленина, д. 92, +7 (4872) 33-23-32",
+    "officialSite": "https://tulsu.ru/",
+    "seeds": [
+      "https://tulsu.ru/sveden/education/vpo",
+      "https://tulsu.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tulsu.ru",
+      "abitur71.tsu.tula.ru"
+    ],
+    "knownScoresUrl": "https://abitur71.tsu.tula.ru/admission-information"
+  },
+  {
+    "shortInst": "ТГПУ им. Л. Н. Толстого",
+    "institution": "Тульский государственный педагогический университет им. Л. Н. Толстого",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, пр. Ленина, д. 125",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: пр. Ленина, д. 125 (корп. 4), +7 (4872) 65-78-29",
+    "officialSite": "https://tsput.ru/",
+    "seeds": [
+      "https://tsput.ru/abitur/pk-{year}.php",
+      "https://tsput.ru/abitur/ege.php",
+      "https://tsput.ru/sveden/education/",
+      "https://www.tsput.ru/abitur/{year}/bakalavr.pdf",
+      "https://www.tsput.ru/abitur/{year}/spezial.pdf",
+      "https://tsput.ru/sveden/education/eduop/",
+      "https://tsput.ru/abitur/{year}/kol_vo_m_kvota_bak.pdf"
+    ],
+    "hosts": [
+      "tsput.ru"
+    ],
+    "knownScoresUrl": "https://www.tsput.ru/abitur/spiski-postupayushchikh/"
+  },
+  {
+    "shortInst": "НИ РХТУ",
+    "institution": "Новомосковский институт (филиал) РХТУ им. Д. И. Менделеева",
+    "type": "vuz",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Дружбы, д. 8",
+    "dormitory": "Есть (обеспечиваются иногородние)",
+    "contacts": "Приёмная комиссия: ул. Дружбы, д. 8, +7 (48762) 4-56-85",
+    "officialSite": "https://ni.muctr.ru/",
+    "seeds": [
+      "https://ni.muctr.ru/sveden/education/",
+      "https://ni.muctr.ru/sveden/"
+    ],
+    "hosts": [
+      "ni.muctr.ru"
+    ]
+  },
+  {
+    "shortInst": "ТФ РЭУ им. Плеханова",
+    "institution": "Тульский филиал Российского экономического университета им. Г. В. Плеханова",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, пр. Ленина, д. 53",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: пр. Ленина, д. 53, пн–пт 08:30–17:30",
+    "officialSite": "https://tulareu.ru/",
+    "seeds": [
+      "https://tulareu.ru/abiturientam/bakalavriat/",
+      "https://tulareu.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tulareu.ru"
+    ]
+  },
+  {
+    "shortInst": "ТФ РАНХиГС",
+    "institution": "Тульский филиал РАНХиГС (Президентская академия)",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, ул. 9 Мая, д. 1",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: +7 (4872) 55-03-67",
+    "officialSite": "https://tula.ranepa.ru/",
+    "seeds": [
+      "https://tula.ranepa.ru/sveden/education/",
+      "https://tula.ranepa.ru/abitur/"
+    ],
+    "hosts": [
+      "tula.ranepa.ru"
+    ]
+  },
+  {
+    "shortInst": "ТФ Финуниверситета",
+    "institution": "Тульский филиал Финансового университета при Правительстве РФ",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, ул. Оружейная, д. 1а",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: +7 (4872) 22-45-75, 22-46-96",
+    "officialSite": "https://www.fa.ru/tula/",
+    "seeds": [
+      "https://www.fa.ru/tula/for-applicants/priyemka/statistika-priema/",
+      "https://www.fa.ru/tula/for-applicants/bachelor/control/",
+      "https://www.fa.ru/tula/for-applicants/bachelor/price/",
+      "https://www.fa.ru/tula/for-applicants/"
+    ],
+    "hosts": [
+      "fa.ru"
+    ],
+    "pathPrefix": "/tula/"
+  },
+  {
+    "shortInst": "ТИ ВГУЮ (РПА)",
+    "institution": "Тульский институт (филиал) ВГУЮ (РПА Минюста России)",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, пр. Ленина, д. 104",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: пр. Ленина, д. 104, +7 (4872) 70-02-24",
+    "officialSite": "https://tula.rpa-mu.ru/",
+    "seeds": [
+      "https://tula.rpa-mu.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tula.rpa-mu.ru"
+    ]
+  },
+  {
+    "shortInst": "ТФ МЮИ",
+    "institution": "Тульский филиал Международного юридического института",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, ул. Демидовская плотина, д. 13",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: tula@lawinst.ru",
+    "officialSite": "https://tula.lawacademy.ru/",
+    "seeds": [
+      "https://tula.lawacademy.ru/sveden/education/",
+      "https://tula.lawacademy.ru/sveden/"
+    ],
+    "hosts": [
+      "tula.lawacademy.ru"
+    ]
+  },
+  {
+    "shortInst": "ТИУБ им. Демидова",
+    "institution": "Тульский институт управления и бизнеса им. Н. Д. Демидова",
+    "type": "vuz",
+    "city": "Тула",
+    "address": "г. Тула, ул. Болдина, д. 98б",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: ул. Болдина, д. 98б",
+    "officialSite": "https://www.xn--90an3af.xn--p1ai/",
+    "seeds": [
+      "https://www.xn--90an3af.xn--p1ai/sveden/education/",
+      "https://xn--90an3af.xn--p1ai/sveden/education/"
+    ],
+    "hosts": [
+      "xn--90an3af.xn--p1ai"
+    ]
+  },
+  {
+    "shortInst": "ТГМК им. Н. Демидова",
+    "institution": "Тульский государственный машиностроительный колледж им. Н. Демидова",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Металлистов, д. 2а",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 77-00-81, пн–пт 08:00–16:30",
+    "officialSite": "https://tgmk-tula.ru/",
+    "seeds": [
+      "https://tgmk-tula.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tgmk-tula.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тгмк-им-н-демидова/"
+  },
+  {
+    "shortInst": "ТКСиОТ",
+    "institution": "Тульский колледж строительства и отраслевых технологий (вкл. бывш. ТГКСТ)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Рязанская, д. 40 / пр. Ленина, д. 43",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 24-07-73, 31-26-01",
+    "officialSite": "https://tksiot.ru/",
+    "seeds": [
+      "https://www.tksiot.ru/sveden/education/eduop/",
+      "https://tksiot.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tksiot.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тксиот/"
+  },
+  {
+    "shortInst": "ТКПТС",
+    "institution": "Тульский колледж профессиональных технологий и сервиса (вкл. Белёвское отделение)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Чмутова, д. 1в (отделение в г. Белёв)",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 22-15-21",
+    "officialSite": "https://tkptis.tula.su/",
+    "seeds": [
+      "https://tkptis.tula.su/reception.html",
+      "https://tkptis.tula.su/docs/reception/kcp.pdf",
+      "https://tkptis.tula.su/sveden/education/",
+      "https://tkptis.tula.su/sveden/"
+    ],
+    "hosts": [
+      "tkptis.tula.su"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ткптис/"
+  },
+  {
+    "shortInst": "ТТЭК им. А. Г. Рогова",
+    "institution": "Тульский технико-экономический колледж им. А. Г. Рогова (вкл. Суворовское отделение)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Фрунзе, д. 15 (отделение в г. Суворов)",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 31-22-19",
+    "officialSite": "https://www.ttecr.ru/",
+    "seeds": [
+      "https://ttecr.ru/sveden/education/",
+      "https://ttecr.ru/sveden/"
+    ],
+    "hosts": [
+      "ttecr.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ттэк-им-аг-рогова/"
+  },
+  {
+    "shortInst": "ТГТК",
+    "institution": "Тульский государственный технологический колледж",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Коминтерна, д. 49",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 39-19-00",
+    "officialSite": "https://tgtk-tula.ru/",
+    "seeds": [
+      "https://tgtk-tula.ru/sveden/education/",
+      "https://tgtk-tula.ru/sveden/"
+    ],
+    "hosts": [
+      "tgtk-tula.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тгтк/"
+  },
+  {
+    "shortInst": "ТПК",
+    "institution": "Тульский педагогический колледж",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Староникитская, д. 38б",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: ул. Староникитская, д. 38б",
+    "officialSite": "https://www.tpk1.ru/",
+    "seeds": [
+      "https://tpk1.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tpk1.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тпк/"
+  },
+  {
+    "shortInst": "ТОМК",
+    "institution": "Тульский областной медицинский колледж",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Демонстрации, д. 26а",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 50-53-69",
+    "officialSite": "https://gpou-tomk.ru/",
+    "seeds": [
+      "https://gpou-tomk.ru/sveden/education/",
+      "https://gpou-tomk.ru/sveden/"
+    ],
+    "hosts": [
+      "gpou-tomk.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-томк/"
+  },
+  {
+    "shortInst": "ТОККиИ",
+    "institution": "Тульский областной колледж культуры и искусства",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, пр. Ленина, д. 75",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 26-88-40",
+    "officialSite": "https://www.toccii.ru/",
+    "seeds": [
+      "https://toccii.ru/sveden/education/",
+      "https://toccii.ru/sveden/"
+    ],
+    "hosts": [
+      "toccii.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-токкии/"
+  },
+  {
+    "shortInst": "ТКИ им. Даргомыжского",
+    "institution": "Тульский колледж искусств им. А. С. Даргомыжского",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Л. Толстого, д. 114а",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: +7 (4872) 35-04-21",
+    "officialSite": "https://www.tulartcollege.ru/",
+    "seeds": [
+      "https://tulartcollege.ru/sveden/education/",
+      "https://tulartcollege.ru/sveden/"
+    ],
+    "hosts": [
+      "tulartcollege.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тки-им-ас-даргомыжского/"
+  },
+  {
+    "shortInst": "ТСХК им. И. С. Ефанова",
+    "institution": "Тульский сельскохозяйственный колледж им. И. С. Ефанова",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Оборонная, д. 93",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: ул. Оборонная, д. 93",
+    "officialSite": "https://www.tchk071.ru/",
+    "seeds": [
+      "https://www.tchk071.ru/sveden/education/",
+      "https://tchk071.ru/sveden/education/"
+    ],
+    "hosts": [
+      "tchk071.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тсхк-им-ис-ефанова/"
+  },
+  {
+    "shortInst": "ТТСТ",
+    "institution": "Тульский техникум социальных технологий",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Луначарского, д. 1",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 47-51-35, 47-51-78",
+    "officialSite": "https://xn--90a0aaacu.xn--p1ai/",
+    "seeds": [
+      "https://xn--90a0aaacu.xn--p1ai/sveden/education/",
+      "https://xn--90a0aaacu.xn--p1ai/sveden/"
+    ],
+    "hosts": [
+      "xn--90a0aaacu.xn--p1ai"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ттст/"
+  },
+  {
+    "shortInst": "ТК им. С. И. Мосина (ТулГУ)",
+    "institution": "Технический колледж им. С. И. Мосина (ТулГУ)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Коминтерна, д. 53",
+    "dormitory": "Есть (студгородок ТулГУ)",
+    "contacts": "Приёмная комиссия ТулГУ: пр. Ленина, д. 92",
+    "officialSite": "https://tulsu.ru/",
+    "seeds": [
+      "https://abitur71.tsu.tula.ru/college",
+      "https://tulsu.ru/sveden/education/spo",
+      "https://tulsu.ru/faculty-landing/tekhnicheskiy-kolledzh-im-si-mosina"
+    ],
+    "hosts": [
+      "tulsu.ru",
+      "abitur71.tsu.tula.ru"
+    ],
+    "knownScoresUrl": "https://abitur71.tsu.tula.ru/school-daily"
+  },
+  {
+    "shortInst": "СТК",
+    "institution": "Социально-технологический колледж (АНО ПО «СТК»)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Рязанская, д. 1",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: +7 (4872) 70-03-52",
+    "officialSite": "https://ctk71.ru/",
+    "seeds": [
+      "https://ctk71.ru/sveden/education/"
+    ],
+    "hosts": [
+      "ctk71.ru"
+    ]
+  },
+  {
+    "shortInst": "ОСЭК",
+    "institution": "Открытый социально-экономический колледж (ОСЭК)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Менделеевская, д. 1",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: +7 (800) 500-71-71, +7 (4872) 52-65-01",
+    "officialSite": "https://i-spo.ru/",
+    "seeds": [
+      "https://pk.i-spo.ru/",
+      "https://i-spo.ru/sveden/education/",
+      "https://pk.i-spo.ru/sveden/education/"
+    ],
+    "hosts": [
+      "i-spo.ru",
+      "pk.i-spo.ru"
+    ]
+  },
+  {
+    "shortInst": "ТЭУ",
+    "institution": "Техникум экономики и управления (АНО ПО «ТЭУ»)",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, ул. Болдина, д. 98б",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: ул. Болдина, д. 98б",
+    "officialSite": "https://tulteu.ru/",
+    "seeds": [
+      "https://tulteu.ru/sveden/education/",
+      "https://tulteu.ru/sveden/"
+    ],
+    "hosts": [
+      "tulteu.ru"
+    ]
+  },
+  {
+    "shortInst": "IT Колледж «Академия ТОП»",
+    "institution": "IT Колледж — Тульский филиал ММКЦТ «Академия ТОП»",
+    "type": "spo",
+    "city": "Тула",
+    "address": "г. Тула, центральный кампус",
+    "dormitory": "Нет",
+    "contacts": "Приёмная комиссия: tula.top-academy.ru (только платное обучение)",
+    "officialSite": "https://tula.top-academy.ru/",
+    "seeds": [
+      "https://tula.top-academy.ru/college"
+    ],
+    "hosts": [
+      "tula.top-academy.ru"
+    ],
+    "pathPrefix": "/"
+  },
+  {
+    "shortInst": "НПК",
+    "institution": "Новомосковский политехнический колледж",
+    "type": "spo",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Калинина, д. 22",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48762) 6-40-51",
+    "officialSite": "https://n-p-k.ru/",
+    "seeds": [
+      "https://n-p-k.ru/sveden/education/",
+      "https://n-p-k.ru/sveden/"
+    ],
+    "hosts": [
+      "n-p-k.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-нпк/"
+  },
+  {
+    "shortInst": "НМК",
+    "institution": "Новомосковский многопрофильный колледж (вкл. строительное отделение)",
+    "type": "spo",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Берёзовая, д. 30 / ул. Мира, д. 20",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48762) 4-44-11",
+    "officialSite": "https://nmk71.ru/",
+    "seeds": [
+      "https://nmk71.ru/sveden/education/",
+      "https://nmk71.ru/sveden/"
+    ],
+    "hosts": [
+      "nmk71.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-нмк/"
+  },
+  {
+    "shortInst": "НТПБ",
+    "institution": "Новомосковский техникум пищевых биотехнологий",
+    "type": "spo",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Куйбышева, д. 16",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48762) 6-14-63",
+    "officialSite": "https://gpoutontpb.ru/",
+    "seeds": [
+      "https://gpoutontpb.ru/sveden/education/",
+      "https://gpoutontpb.ru/sveden/"
+    ],
+    "hosts": [
+      "gpoutontpb.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-нтпб/"
+  },
+  {
+    "shortInst": "НМК им. Глинки",
+    "institution": "Новомосковский музыкальный колледж им. М. И. Глинки",
+    "type": "spo",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Берёзовая, д. 7",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Новомосковск, ул. Берёзовая, д. 7",
+    "officialSite": "https://www.glinkacollege.ru/",
+    "seeds": [
+      "https://glinkacollege.ru/sveden/education/",
+      "https://glinkacollege.ru/sveden/"
+    ],
+    "hosts": [
+      "glinkacollege.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-нмк-им-ми-глинки/"
+  },
+  {
+    "shortInst": "УОРТО",
+    "institution": "Училище (колледж) олимпийского резерва Тульской области",
+    "type": "spo",
+    "city": "Новомосковск",
+    "address": "г. Новомосковск, ул. Пашанина, д. 12а",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Новомосковск, ул. Пашанина, д. 12а",
+    "officialSite": "https://xn--71-emcin.xn--p1ai/",
+    "seeds": [
+      "https://xn--71-emcin.xn--p1ai/sveden/education/"
+    ],
+    "hosts": [
+      "xn--71-emcin.xn--p1ai"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-уорто/"
+  },
+  {
+    "shortInst": "ЩПК",
+    "institution": "Щёкинский политехнический колледж",
+    "type": "spo",
+    "city": "Щёкино",
+    "address": "г. Щёкино, ул. Советская, д. 1",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Щёкино, ул. Советская, д. 1",
+    "officialSite": "https://www.schpk.ru/",
+    "seeds": [
+      "https://www.schpk.ru/sveden/education/"
+    ],
+    "hosts": [
+      "schpk.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-щпк/"
+  },
+  {
+    "shortInst": "ТЭК",
+    "institution": "Тульский экономический колледж",
+    "type": "spo",
+    "city": "Щёкино",
+    "address": "г. Щёкино, ул. Советская, д. 26",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48751) 5-42-32",
+    "officialSite": "https://tulatek.ru/",
+    "seeds": [
+      "https://tulatek.ru/sveden/education/",
+      "https://tulatek.ru/sveden/"
+    ],
+    "hosts": [
+      "tulatek.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тэк/"
+  },
+  {
+    "shortInst": "Крапивенский ЛХТ",
+    "institution": "Крапивенский лесхоз-техникум",
+    "type": "spo",
+    "city": "Крапивна (Щёкинский р-н)",
+    "address": "Щёкинский р-н, с. Крапивна, ул. Советская, д. 60",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: с. Крапивна, ул. Советская, д. 60",
+    "officialSite": "https://www.schpk.ru/",
+    "seeds": [],
+    "hosts": [
+      "schpk.ru"
+    ],
+    "archiveLocation": true,
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-щпк/"
+  },
+  {
+    "shortInst": "ДПК",
+    "institution": "Донской политехнический колледж",
+    "type": "spo",
+    "city": "Донской",
+    "address": "г. Донской, мкр. Центральный, ул. Октябрьская, д. 49",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48746) 5-15-80",
+    "officialSite": "https://politehdon.ru/",
+    "seeds": [
+      "https://politehdon.ru/sveden/education/"
+    ],
+    "hosts": [
+      "politehdon.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-дпк/"
+  },
+  {
+    "shortInst": "ДКИТ",
+    "institution": "Донской колледж информационных технологий",
+    "type": "spo",
+    "city": "Донской",
+    "address": "г. Донской, мкр. Центральный, ул. Новая, д. 34",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: мкр. Центральный, ул. Новая, д. 34",
+    "officialSite": "https://politehdon.ru/",
+    "seeds": [],
+    "hosts": [
+      "politehdon.ru"
+    ],
+    "archiveLocation": true,
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-дпк/"
+  },
+  {
+    "shortInst": "УПК",
+    "institution": "Узловский политехнический колледж",
+    "type": "spo",
+    "city": "Узловая",
+    "address": "г. Узловая, ул. Трудовые резервы, д. 13",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48731) 5-92-70, 6-42-77",
+    "officialSite": "https://utk71.ru/",
+    "seeds": [
+      "https://utk71.ru/sveden/education/",
+      "https://utk71.ru/sveden/"
+    ],
+    "hosts": [
+      "utk71.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-упк/"
+  },
+  {
+    "shortInst": "УЖТ (ПГУПС)",
+    "institution": "Узловский железнодорожный техникум — филиал ПГУПС",
+    "type": "spo",
+    "city": "Узловая",
+    "address": "г. Узловая, ул. Заводская, д. 1",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Узловая, ул. Заводская, д. 1",
+    "officialSite": "https://uzlovaya.pgups.ru/",
+    "seeds": [
+      "https://uzlovaya.pgups.ru/sveden/education/",
+      "https://uzlovaya.pgups.ru/sveden/"
+    ],
+    "hosts": [
+      "uzlovaya.pgups.ru"
+    ]
+  },
+  {
+    "shortInst": "ТЖТ им. Сафонова",
+    "institution": "Техникум железнодорожного транспорта им. Б. Ф. Сафонова",
+    "type": "spo",
+    "city": "Узловая",
+    "address": "г. Узловая, ул. Фрунзе, д. 2",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Узловая, ул. Фрунзе, д. 2",
+    "officialSite": "https://tzht.ru/",
+    "seeds": [
+      "https://tzht.ru/sveden/education/",
+      "https://tzht.ru/sveden/"
+    ],
+    "hosts": [
+      "tzht.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-тжт-им-бф-сафонова/"
+  },
+  {
+    "shortInst": "АХТТ",
+    "institution": "Алексинский химико-технологический техникум",
+    "type": "spo",
+    "city": "Алексин",
+    "address": "г. Алексин, пл. Победы, д. 12",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48753) 4-12-76",
+    "officialSite": "https://ahtt.com.ru/",
+    "seeds": [
+      "https://ahtt.com.ru/svedeniya-ob-oo.html",
+      "https://ahtt.com.ru/sveden/education/"
+    ],
+    "hosts": [
+      "ahtt.com.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ахтт/"
+  },
+  {
+    "shortInst": "АМТ",
+    "institution": "Алексинский машиностроительный техникум",
+    "type": "spo",
+    "city": "Алексин",
+    "address": "г. Алексин, ул. Гремицы, д. 8а",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Алексин, ул. Гремицы, д. 8а",
+    "officialSite": "https://aleksin-amt.ru/",
+    "seeds": [],
+    "hosts": [
+      "aleksin-amt.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-амт/"
+  },
+  {
+    "shortInst": "БПК",
+    "institution": "Богородицкий политехнический колледж",
+    "type": "spo",
+    "city": "Богородицк",
+    "address": "г. Богородицк, ул. Коммунаров, д. 157",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (48761) 7-12-09",
+    "officialSite": "https://bpk.com.ru/",
+    "seeds": [
+      "https://bpk.com.ru/sveden/education/"
+    ],
+    "hosts": [
+      "bpk.com.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-бпк/"
+  },
+  {
+    "shortInst": "СХК «Богородицкий»",
+    "institution": "Сельскохозяйственный колледж «Богородицкий» им. И. А. Стебута",
+    "type": "spo",
+    "city": "Богородицк",
+    "address": "г. Богородицк, ул. Коммунаров, д. 102",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Богородицк, ул. Коммунаров, д. 102",
+    "officialSite": "https://www.sxkb.ru/",
+    "seeds": [
+      "https://sxkb.ru/sveden/education/",
+      "https://sxkb.ru/sveden/"
+    ],
+    "hosts": [
+      "sxkb.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-схкб-им-иа-стебута/"
+  },
+  {
+    "shortInst": "БМТ",
+    "institution": "Болоховский машиностроительный техникум (вкл. отделение в г. Липки)",
+    "type": "spo",
+    "city": "Болохово",
+    "address": "г. Болохово, ул. Соловцова, д. 22 (отделение в г. Липки)",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Болохово, ул. Соловцова, д. 22",
+    "officialSite": "https://bolohovomt.ru/",
+    "seeds": [
+      "https://www.bolohovomt.ru/sveden/education/",
+      "https://bolohovomt.ru/sveden/education/"
+    ],
+    "hosts": [
+      "bolohovomt.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-бмт/"
+  },
+  {
+    "shortInst": "ЕХТТ",
+    "institution": "Ефремовский химико-технологический техникум",
+    "type": "spo",
+    "city": "Ефремов",
+    "address": "г. Ефремов, ул. Химиков, д. 3",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Ефремов, ул. Химиков, д. 3",
+    "officialSite": "https://xn--e1a0aak.xn--p1ai/",
+    "seeds": [
+      "https://xn--e1a0aak.xn--p1ai/sveden/education/",
+      "https://xn--e1a0aak.xn--p1ai/sveden/"
+    ],
+    "hosts": [
+      "xn--e1a0aak.xn--p1ai"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ехтт/"
+  },
+  {
+    "shortInst": "ЯТТ",
+    "institution": "Ясногорский технологический техникум",
+    "type": "spo",
+    "city": "Ясногорск",
+    "address": "г. Ясногорск, ул. П. Смидовича, д. 10",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: г. Ясногорск, ул. П. Смидовича, д. 10",
+    "officialSite": "https://jatt.edusite.ru/",
+    "seeds": [
+      "https://jatt.edusite.ru/sveden/education/",
+      "https://jatt.edusite.ru/"
+    ],
+    "hosts": [
+      "jatt.edusite.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-ятт/"
+  },
+  {
+    "shortInst": "ЧППК",
+    "institution": "Чернский профессионально-педагогический колледж",
+    "type": "spo",
+    "city": "Чернь",
+    "address": "п. Чернь, ул. Свободная, д. 48",
+    "dormitory": "Есть",
+    "contacts": "Приёмная комиссия: +7 (4872) 77-05-80",
+    "officialSite": "https://www.chernppk.ru/",
+    "seeds": [],
+    "hosts": [
+      "chernppk.ru"
+    ],
+    "directoryUrl": "https://xn--90a0aaacu.xn--p1ai/bpoo-to/образование/поо-то/гпоу-то-чппк/"
+  }
+]

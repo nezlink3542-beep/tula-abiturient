@@ -1,0 +1,3359 @@
+{
+  "campaignYear": 2026,
+  "checkedAt": "2026-12-30T04:11:25+03:00",
+  "regionalOrder": "same-official-document",
+  "sources": [
+    {
+      "shortInst": "ТулГУ",
+      "opened": 72,
+      "attempts": [
+        {
+          "url": "https://tulsu.ru/sveden/education/vpo",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/sveden/education",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/sveden/paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/sveden/vacant",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/sveden/education",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/statistics-priem",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/events/zayavleniya-na-apellyatsiyu-o-nesoglasii-s-poluchennoy-otsenkoy-abiturientov-postupayushchikh-na-kommercheskie-mesta-prinimayutsya-do-13-avgusta-2026-goda-do-1100",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/international-applicants",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/sveden/paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/paid_edu/poloplatobrusl2021-2.zip",
+          "result": "unsupported-content"
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/paid_edu/pol_o_plat_obr_usl2021-izm1.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/fin/920_07052026.pdf",
+          "result": "file-too-large"
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/fin/1137_01062026.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/paid_edu/spravka_monitoring_2026-27.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/storage/app/media/download/sveden/fin/515_31032025.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/programs/01.03.02",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/01.03.03",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/programs/04.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/06.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/07.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/08.03.01",
+          "result": "html",
+          "facts": 12
+        },
+        {
+          "url": "https://tulsu.ru/programs/09.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/09.03.02",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/09.03.03",
+          "result": "html",
+          "facts": 6
+        },
+        {
+          "url": "https://tulsu.ru/programs/09.03.04",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/10.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/10.05.03",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/11.05.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/12.03.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/12.03.02",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/programs/12.03.03",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/13.03.02",
+          "result": "html",
+          "facts": 12
+        },
+        {
+          "url": "https://tulsu.ru/programs/15.03.01",
+          "result": "html",
+          "facts": 11
+        },
+        {
+          "url": "https://tulsu.ru/programs/15.03.04",
+          "result": "html",
+          "facts": 6
+        },
+        {
+          "url": "https://tulsu.ru/programs/15.03.05",
+          "result": "html",
+          "facts": 6
+        },
+        {
+          "url": "https://tulsu.ru/programs/15.03.06",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/15.05.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/17.05.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/17.05.02",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/19.03.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/20.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/21.03.01",
+          "result": "html",
+          "facts": 2
+        },
+        {
+          "url": "https://tulsu.ru/programs/21.03.02",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/21.05.04",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/22.03.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/23.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/23.03.02",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/programs/23.03.03",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/23.05.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/24.03.02",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/24.05.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/24.05.02",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/24.05.06",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/27.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/27.03.02",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/programs/27.03.04",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/29.03.03",
+          "result": "ReadTimeout"
+        },
+        {
+          "url": "https://tulsu.ru/programs/31.05.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/31.05.02",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/37.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/37.05.01",
+          "result": "ReadTimeout"
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.03.01",
+          "result": "html",
+          "facts": 6
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.03.02",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.03.04",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.03.06",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.05.01",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://tulsu.ru/programs/38.05.02",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/39.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/40.03.01",
+          "result": "html",
+          "facts": 8
+        },
+        {
+          "url": "https://tulsu.ru/programs/40.05.04",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/41.03.04",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/42.03.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/42.03.02",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/42.03.05",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/43.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/43.03.03",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/44.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/45.03.02",
+          "result": "html",
+          "facts": 6
+        },
+        {
+          "url": "https://tulsu.ru/programs/48.03.01",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://tulsu.ru/programs/49.03.01",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://tulsu.ru/programs/54.03.01",
+          "result": "html",
+          "facts": 5
+        }
+      ],
+      "issues": {
+        "HTTP 404": 6,
+        "unsupported-content": 1,
+        "scan-or-no-text": 3,
+        "file-too-large": 1,
+        "no-scoped-facts": 1,
+        "ReadTimeout": 2
+      }
+    },
+    {
+      "shortInst": "ТГПУ им. Л. Н. Толстого",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://tsput.ru/abitur/pk-2026.php",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/abitur/ege.php",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/sveden/education/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.tsput.ru/abitur/2026/bakalavr.pdf",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.tsput.ru/abitur/2026/spezial.pdf",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/sveden/education/eduop/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/abitur/2026/kol_vo_m_kvota_bak.pdf",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/abitur/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/priem/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/sveden/vacant/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://tsput.ru/",
+          "result": "robots-unavailable: ConnectError"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: ConnectError": 12
+      }
+    },
+    {
+      "shortInst": "НИ РХТУ",
+      "opened": 16,
+      "attempts": [
+        {
+          "url": "https://ni.muctr.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/sveden/common/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/abitur/",
+          "result": "html",
+          "facts": 29
+        },
+        {
+          "url": "https://ni.muctr.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ni.muctr.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ni.muctr.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/abitur/bachelor/pk/contact/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/sveden/paid-edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/institute/administration/comission/priem-2025-2026/",
+          "result": "html",
+          "facts": 29
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/documents/Regulations_on_the_procedure_for_providing_paid_educational_services.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/iblock/d91/2tdz1ot9caoh1su6m3stuef0o1l9zxqp.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2025_2026_1_course.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2025_2026_1_course_f.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2025_2026.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2024_2025_1_course_new.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2024_2025_new.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://ni.muctr.ru/upload/nirhtu/sveden/paid-edu/Order_cost_2023_2024_1_course.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "scan-or-no-text": 8
+      }
+    },
+    {
+      "shortInst": "ТФ РЭУ им. Плеханова",
+      "opened": 8,
+      "attempts": [
+        {
+          "url": "https://tulareu.ru/abiturientam/bakalavriat/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/sveden/education/",
+          "result": "empty"
+        },
+        {
+          "url": "https://tulareu.ru/abitur/",
+          "result": "empty"
+        },
+        {
+          "url": "https://tulareu.ru/priem/",
+          "result": "empty"
+        },
+        {
+          "url": "https://tulareu.ru/sveden/paid_edu/",
+          "result": "empty"
+        },
+        {
+          "url": "https://tulareu.ru/sveden/vacant/",
+          "result": "empty"
+        },
+        {
+          "url": "https://tulareu.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/abiturientam/spo/8_O_stoimosti_na_2026-2027_Tula.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/docs/tip-dog-1.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/docs/tip-dog-2.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulareu.ru/docs/tip-dog-3.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "http://tulareu.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://tulareu.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://tulareu.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "empty": 5,
+        "scan-or-no-text": 1,
+        "no-scoped-facts": 3
+      }
+    },
+    {
+      "shortInst": "ТФ РАНХиГС",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://tula.ranepa.ru/sveden/education/",
+          "result": "no-public-page"
+        },
+        {
+          "url": "https://tula.ranepa.ru/abitur/",
+          "result": "no-public-page"
+        },
+        {
+          "url": "https://tula.ranepa.ru/priem/",
+          "result": "no-public-page"
+        },
+        {
+          "url": "https://tula.ranepa.ru/sveden/paid_edu/",
+          "result": "no-public-page"
+        },
+        {
+          "url": "https://tula.ranepa.ru/sveden/vacant/",
+          "result": "no-public-page"
+        },
+        {
+          "url": "https://tula.ranepa.ru/",
+          "result": "no-public-page"
+        }
+      ],
+      "issues": {
+        "no-public-page": 6
+      }
+    },
+    {
+      "shortInst": "ТФ Финуниверситета",
+      "opened": 9,
+      "attempts": [
+        {
+          "url": "https://www.fa.ru/tula/for-applicants/priyemka/statistika-priema/",
+          "result": "html",
+          "facts": 5
+        },
+        {
+          "url": "https://www.fa.ru/tula/for-applicants/bachelor/control/",
+          "result": "html",
+          "facts": 16
+        },
+        {
+          "url": "https://www.fa.ru/tula/for-applicants/bachelor/price/",
+          "result": "html",
+          "facts": 7
+        },
+        {
+          "url": "https://www.fa.ru/tula/for-applicants/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.fa.ru/tula/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.fa.ru/tula/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.fa.ru/tula/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.fa.ru/tula/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.fa.ru/tula/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.fa.ru/tula/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.fa.ru/tula/search/?q=Поступающим",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2
+      }
+    },
+    {
+      "shortInst": "ТИ ВГУЮ (РПА)",
+      "opened": 16,
+      "attempts": [
+        {
+          "url": "https://tula.rpa-mu.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/sveden/paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/postupayuschim",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/pk",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/postupayuschim/info",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/postupayuschim/info_spo",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/informaciya-dlya-abiturientov-inostrannyh-grazhdan",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/sveden/paid_edu/Порядок%20предоставления%20платных%20образовательных%20услуг.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/Документы/Svedenija_ob_OO/Platnye_uslugi/Приказ%20от%2022.04.2026%20№%2001-136%20Платные%20образовательные%20услуги.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/Документы/Svedenija_ob_OO/Platnye_uslugi/Справка%20о%20результатах%20мониторинга%20стоимости%20ПОУ%20в%202025-2026%20г.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/2026/Приемная_кампания_2026/Общая%20инфо%20на%20сайт/Договор%20об%20оказании%20платных%20образовательных%20услуг.docx",
+          "result": "unsupported-content"
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/Документы/Svedenija_ob_OO/Platnye_uslugi/Стоимость%20обучения%20в%202025-2026%20уч.г.%201-курс_подпись-1.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.rpa-mu.ru/Media/tula/Документы/Svedenija_ob_OO/Platnye_uslugi/Приказ%20№%2001-170%20от%2025.05.26%20с%20эцп%20(1).pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 1,
+        "no-scoped-facts": 2,
+        "scan-or-no-text": 3,
+        "unsupported-content": 1
+      }
+    },
+    {
+      "shortInst": "ТФ МЮИ",
+      "opened": 16,
+      "attempts": [
+        {
+          "url": "https://tula.lawacademy.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.lawacademy.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/abitur/decrees/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/abitur/address/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/d31/ok8ncpw8vq4i5rhfczyt5cgxzijxmlua.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/248/51478g4t9i6r18aiid4ba92mqn886j73.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/b2b/agqkgzs5av33ui7z4diypr7hnac5j6gp.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/ac2/ijjj1nvr8rlth4ktmn9reg7ebigkqkln.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/fad/3azpw87p1n0uiag6iwl6jigek42yxc0m.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/956/vihta1hckcvxiil6vqlej640fdy4es1a.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/upload/constructor/c1e/xb3ldtxgc7qersesq3ao2mhqlb3wywvc.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.lawacademy.ru/abitur/address/price/",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 1,
+        "no-scoped-facts": 7
+      }
+    },
+    {
+      "shortInst": "ТИУБ им. Демидова",
+      "opened": 13,
+      "attempts": [
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90an3af.xn--p1ai/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90an3af.xn--p1ai/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90an3af.xn--p1ai/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/news/n686.html",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/Poryadok_okazaniya_platnyx_obrazovatelynyx_uslug.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/eip/Prikaz_dlya_1_kursa_26-27_uch.g..pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/vid/Prikaz_dlya_2-5_kursa_2026.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/ric/Spravka_o_rezulytatax_monitoringa_stoimosti_platnyx_obrazovatel.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/aic/Prikaz_o_stoimosti_obucheniya_na_2026-2027_uchebnyi_god.docx",
+          "result": "unsupported-content"
+        },
+        {
+          "url": "https://www.xn--90an3af.xn--p1ai/sveden/files/rij/Prikaz_ob_ustanovlenii_stoimosti_platnyx_obrazovatelynyx_uslug_na_2025-2026_uchebnyi_god.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "no-scoped-facts": 2,
+        "unsupported-content": 1
+      }
+    },
+    {
+      "shortInst": "ТГМК им. Н. Демидова",
+      "opened": 11,
+      "attempts": [
+        {
+          "url": "https://tgmk-tula.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/abiturientu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/priem/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/abiturientu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/wp-content/uploads/2025/04/ПОЛОЖЕНИЕ-о-платных-образовательных-услугах-2024-2.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/wp-content/uploads/2014/11/0141_230825235008_001.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/wp-content/uploads/2018/12/dog_mcfpk.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/wp-content/uploads/2026/06/Перечень-платных-услуг.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tgmk-tula.ru/docs/p8/O_stoimosti%20obucheniia_2026-2027++.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "no-scoped-facts": 2,
+        "scan-or-no-text": 3
+      }
+    },
+    {
+      "shortInst": "ТКСиОТ",
+      "opened": 16,
+      "attempts": [
+        {
+          "url": "https://www.tksiot.ru/sveden/education/eduop/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/priem-zayavok-na-podderzhku-proektov-po-teme-obespechenie-kadrami-prioritetnyh-otraslej-ekonomiki/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tksiot.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tksiot.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/pologhenie_ob_okazanii_platnyx_obrazovatelynyx_uslug_(1)(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/ziw/Pologhenie_ob_okazanii_platnyz_obrazovatelynyx_uslug.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/pologhenie_ob_okazanii_platnyx_obrazovatelynyx_uslug_(1)(2).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/aim/Pologhenie_ob_okazanii_platnyz_obrazovatelynyx_uslug(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/img133.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tksiot.ru/sveden/files/pologhenie_ob_okazanii_platnyx_obrazovatelynyx_uslug_(1)(4).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tksiot.ru/sveden/files/pologhenie_ob_okazanii_platnyx_obrazovatelynyx_uslug_(1)(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "no-scoped-facts": 7
+      }
+    },
+    {
+      "shortInst": "ТКПТС",
+      "opened": 4,
+      "attempts": [
+        {
+          "url": "https://tkptis.tula.su/reception.html",
+          "result": "html",
+          "facts": 20
+        },
+        {
+          "url": "https://tkptis.tula.su/docs/reception/kcp.pdf",
+          "result": "multi-institution-document",
+          "facts": 0
+        },
+        {
+          "url": "https://tkptis.tula.su/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tkptis.tula.su/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tkptis.tula.su/paid_services.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tkptis.tula.su/docs/documents/postanovlenie-697.doc",
+          "result": "unsupported-content"
+        }
+      ],
+      "issues": {
+        "multi-institution-document": 1,
+        "HTTP 404": 6,
+        "unsupported-content": 1
+      }
+    },
+    {
+      "shortInst": "ТТЭК им. А. Г. Рогова",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://ttecr.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ttecr.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.ttecr.ru/abitur/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.ttecr.ru/priem/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.ttecr.ru/sveden/education/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.ttecr.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.ttecr.ru/sveden/vacant/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.ttecr.ru/",
+          "result": "robots-unavailable: ConnectError"
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "robots-unavailable: ConnectError": 6
+      }
+    },
+    {
+      "shortInst": "ТГТК",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://tgtk-tula.ru/sveden/education/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/sveden/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/abitur/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/priem/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/sveden/vacant/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://tgtk-tula.ru/",
+          "result": "robots-unavailable: robots-redirect"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: robots-redirect": 7
+      }
+    },
+    {
+      "shortInst": "ТПК",
+      "opened": 11,
+      "attempts": [
+        {
+          "url": "https://tpk1.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tpk1.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/sveden/paid_edu.htm",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/entrant2.htm",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://www.tpk1.ru/entrant7.htm",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/05_entr.pdf",
+          "result": "file-too-large"
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/09_entr.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/09_2_entr.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/09_1_1_entr.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/09_1_2_entr.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/text/document/09_1_3_entr.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/abiturient/29entr.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tpk1.ru/abiturient/30entr.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 6,
+        "file-too-large": 1,
+        "scan-or-no-text": 4,
+        "no-scoped-facts": 3
+      }
+    },
+    {
+      "shortInst": "ТОМК",
+      "opened": 12,
+      "attempts": [
+        {
+          "url": "https://gpou-tomk.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpou-tomk.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpou-tomk.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/entrants/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/accreditation/normative/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/entrants/plan/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/entrants/tuition_fee/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/entrants/lists_of_enrolled_students/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/upload/iblock/2c6/enipigndvnmdw42nard47yq2q03rgryc/Izmeneniya.PDF",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://gpou-tomk.ru/upload/iblock/a62/yhenz43z8wc19f5rots4xq7g9ordqlcf/polozhenie.PDF",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://gpou-tomk.ru/upload/iblock/033/94iimyj1hvn0ciovsb4dtiw2aa1q9o6y/Dogovor-_1_.docx",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://gpou-tomk.ru/upload/iblock/121/iz7a69p7mhf1iz4h6jhvq5rwon713qqr/Prikaz-_34_f-ot-19.03.2026-Ob-uvelich.-st_ti-obraz.-uslug-v-2026_2027-uch.-g..pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://gpou-tomk.ru/uzlovaya/news_block/advt/vnimanie-abiturienty-opublikovany-spiski-dlya-provedeniya-vstupitelnykh-ispytaniy-/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpou-tomk.ru/novomoskovsk/news_block/advt/vnimanie-abiturienty-/",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "robots-disallowed": 4
+      }
+    },
+    {
+      "shortInst": "ТОККиИ",
+      "opened": 15,
+      "attempts": [
+        {
+          "url": "https://toccii.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://toccii.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/priem",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://toccii.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://toccii.ru/sveden/budget/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/priem",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/abiturientam/dokumenty-priemnoy-komissii",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/feedback-form/simple",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.toccii.ru/sveden/files/Pologhenie_o_platnyx_uslugax(2).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://toccii.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://toccii.ru/sveden/files/Pologhenie_o_platnyx_uslugax(2).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "no-scoped-facts": 2
+      }
+    },
+    {
+      "shortInst": "ТКИ им. Даргомыжского",
+      "opened": 6,
+      "attempts": [
+        {
+          "url": "https://tulartcollege.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulartcollege.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/svedeniya-ob-obrazovatelnoj-organizatsii/platnye-obrazovatelnye-uslugi",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/shkola/obshchie-svedeniya",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/abiturientam",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/abiturientam/normativnye-dokumenty",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/abiturientam/plan-priema",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tulartcollege.ru/images/2026-2027/Platniye_uslugi/Prikaz_ob_utv_poloj_ya_2027_pl_uslugi.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/images/2026-2027/Platniye_uslugi/Dogovor_pl_uslugi_26.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/images/2026-2027/Pitanie_doc/Prikaz_st_pl_uslug_27.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/images/2025-2026/Priem2026/priem_komissiya_p.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://www.tulartcollege.ru/images/dokumenti3/Poloj_ravila_Platn.pdf",
+          "result": "robots-disallowed"
+        }
+      ],
+      "issues": {
+        "HTTP 404": 7,
+        "robots-disallowed": 5
+      }
+    },
+    {
+      "shortInst": "ТСХК им. И. С. Ефанова",
+      "opened": 15,
+      "attempts": [
+        {
+          "url": "https://www.tchk071.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tchk071.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/priem/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tchk071.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.tchk071.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/about/paid-services/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/abitur/entrance-quotas/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/distance/stoimost_obucheniya/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tchk071.ru/about/paid-services/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tchk071.ru/abitur/entrance-quotas/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tchk071.ru/distance/stoimost_obucheniya/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/about/abitur/entrance-quotas/  ",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/wp-content/uploads/2021/04/%D0%BE%D1%87%D0%BA%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%B2%D0%B5%D1%80%D1%88%D0%B5%D0%BD%D0%BD%D0%BE%D0%BB%D0%B5%D1%82%D0%BD%D0%B8%D0%B92021.doc",
+          "result": "unsupported-content"
+        },
+        {
+          "url": "https://www.tchk071.ru/wp-content/uploads/2021/04/%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%BE-%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B0%D1%85.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/wp-content/kontent/платные%20услуги/информация%20о%20ценах%20на%20платные%20услуги%20на%2018.06.2026г.%20(1).pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://www.tchk071.ru/wp-content/kontent/ПРИЕМНАЯ%20КОМИССИЯ/КЦП%20очное%20отделение%202026%20(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "unsupported-content": 1,
+        "no-scoped-facts": 1,
+        "scan-or-no-text": 1
+      }
+    },
+    {
+      "shortInst": "ТТСТ",
+      "opened": 11,
+      "attempts": [
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/%D0%BD%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D0%B0%D1%8F-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8-%D0%BA%D0%B0%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%B0/%D0%BD%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%B4%D0%BE%D0%BA%D1%83%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%86%D0%B8%D1%8F/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/document/ТТСТ/Прием/2026-2027/Приказ КЦП 2026.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/document/ТТСТ/Прием/2026-2027/Об утверждении контрольных цифр приема обучающихся на 2026-2027.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/document/ТТСТ/Прием/2026-2027/Приказ о внесении изменения в приказ.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://xn--90a0aaacu.xn--p1ai/document/ТТСТ/Прием/2026-2027/Об организации приема обучающихся на 2026-2027 и состава приемной комиссии.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 1,
+        "scan-or-no-text": 4
+      }
+    },
+    {
+      "shortInst": "ТК им. С. И. Мосина (ТулГУ)",
+      "opened": 15,
+      "attempts": [
+        {
+          "url": "https://abitur71.tsu.tula.ru/college",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/sveden/education/spo",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulsu.ru/faculty-landing/tekhnicheskiy-kolledzh-im-si-mosina",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/statistics-priem",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/montazh-naladka-i-ekspluatatsiya-elektrooborudovaniya-promyshlennyh-i-grazhdanskih-zdaniy",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/tehnicheskaya-ekspluatatsiya-podemno-transportnyh-stroitelnyh-dorozhnyh-mashin-i-oborudovaniya",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/obespechenie-informatsionnoy-bezopasnosti-avtomatizirovannyh-sistem",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/kompyuternye-sistemy-i-kompleksy",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/razrabotka-i-upravlenie-programmnym-obespecheniem",
+          "result": "html",
+          "facts": 3
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/montazh-tehnicheskoe-obsluzhivanie-i-remont-gidravlicheskogo-i-pnevmaticheskogo-oborudovaniya",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/additivnye-tehnologii",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/tehnologiya-mashinostroeniya",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/spetsialnye-mashiny-i-ustroystva",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/college-programmes/organizatsiya-perevozok-i-upravlenie-na-transporte",
+          "result": "html",
+          "facts": 4
+        },
+        {
+          "url": "https://abitur71.tsu.tula.ru/international-applicants",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {}
+    },
+    {
+      "shortInst": "СТК",
+      "opened": 17,
+      "attempts": [
+        {
+          "url": "https://ctk71.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ctk71.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://ctk71.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://ctk71.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/ziv/POLOGHENIE_ob_okazanii_platnyx_obrazovatelynyx_uslug(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/eiu/Pologhenie_ob_okazanii_platnyx_obrazovatelynyx_uslug.(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/tru/Dogovor_ob_okazanii_platnyx_obrazovatelynyx_uslug_akkreditaciya(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/ziy/Dogovor_ob_okazanii_platnyx_obrazovatelynyx_uslug_neakkreditaciya(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/ril/Prikaz_ob_utverghdenii_stoimosti_obucheniya_na_2025-2026_god_priema.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/zif/Prikaz_ob_utverghdenii_stoimosti_obucheniya_na_2025-2026_god_priema_Spb.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/abiturientam/stoimost-obucheniya/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/prikaz-ob-utverzhdenii-stoimosti-obucheniya-na-2023-2024-uchebnyj-god-3.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/Prikaz_ob_utverghdenii_stoimosti_obucheniya_na_2022-2023_uchebnyy_god(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ctk71.ru/sveden/files/ric/Prikaz_ob_utverghdenii_stoimosti_obucheniya_na_2025-2026_god_priema(1).pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 1,
+        "no-scoped-facts": 9
+      }
+    },
+    {
+      "shortInst": "ОСЭК",
+      "opened": 2,
+      "attempts": [
+        {
+          "url": "https://pk.i-spo.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://i-spo.ru/sveden/education/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://pk.i-spo.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://i-spo.ru/abitur/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://i-spo.ru/priem/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://i-spo.ru/sveden/paid_edu/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://i-spo.ru/sveden/vacant/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://i-spo.ru/",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://pk.i-spo.ru/page/stoimost-obucheniya",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "robots-disallowed": 6,
+        "HTTP 404": 1
+      }
+    },
+    {
+      "shortInst": "ТЭУ",
+      "opened": 12,
+      "attempts": [
+        {
+          "url": "https://tulteu.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulteu.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/sveden/education/priem/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/wp-content/uploads/svedobr/document/%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F_%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%BE%D0%B1%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BE_%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0%D0%BC_%D0%BE%D0%B1_%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85_%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/wp-content/uploads/2026/10/documents-review-20261007/tuition-order-source.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/wp-content/uploads/svedobr/document/%D0%9E%D0%B1%D1%89%D0%B5%D0%B5_%D0%BA%D0%BE%D0%BB%D0%B8%D1%87%D0%B5%D1%81%D1%82%D0%B2%D0%BE_%D0%BC%D0%B5%D1%81%D1%82_%D0%B4%D0%BB%D1%8F_%D0%BF%D1%80%D0%B8%D0%B5%D0%BC%D0%B0_%D0%BF%D0%BE_%D0%BA%D0%B0%D0%B6%D0%B4%D0%BE%D0%B8%CC%86_%D1%81%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C_%D0%B2_%D1%82%D0%BE%D0%BC.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/wp-content/uploads/2022/09/19_dogovor_2.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://tulteu.ru/wp-content/uploads/2022/09/20_dogovor_3.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 1,
+        "no-scoped-facts": 3,
+        "scan-or-no-text": 1
+      }
+    },
+    {
+      "shortInst": "IT Колледж «Академия ТОП»",
+      "opened": 2,
+      "attempts": [
+        {
+          "url": "https://tula.top-academy.ru/college",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tula.top-academy.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.top-academy.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.top-academy.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.top-academy.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.top-academy.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tula.top-academy.ru/",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 5
+      }
+    },
+    {
+      "shortInst": "НПК",
+      "opened": 11,
+      "attempts": [
+        {
+          "url": "https://n-p-k.ru/about/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://n-p-k.ru/abitur01/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://n-p-k.ru/about/paid_educational_services/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/about/vacant_seats/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/about/paid_educational_services/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/selection/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/абитуриенту/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/wp-content/uploads/2026/11/РАЗДЕЛ-ПЛАТНЫЕ-ОБРАЗОВАТЕЛЬНЫЕ-УСЛУГИ.-Порядок-оказания-ПОУ.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/wp-content/uploads/2025/02/%D0%9E%D0%B1%D1%80%D0%B0%D0%B7%D0%B5%D1%86-%D0%B4%D0%BE%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D0%B0-%D0%BD%D0%B0-%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5-%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85-%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%83%D1%81%D0%BB%D1%83%D0%B3.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/wp-content/uploads/2026/11/РАЗДЕЛ-ПОУ-Перечень-платных-образовательных-услуг-в-ГПОУ-ТО-НПК.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://n-p-k.ru/wp-content/uploads/2026/02/Положение-о-приемной-комиссии-2026.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "no-scoped-facts": 4
+      }
+    },
+    {
+      "shortInst": "НМК",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://nmk71.ru/sveden/education/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/sveden/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/abitur/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/priem/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/sveden/vacant/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://nmk71.ru/",
+          "result": "robots-unavailable: robots-redirect"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: robots-redirect": 7
+      }
+    },
+    {
+      "shortInst": "НТПБ",
+      "opened": 7,
+      "attempts": [
+        {
+          "url": "https://gpoutontpb.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpoutontpb.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpoutontpb.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpoutontpb.ru/priemnaja-kampanija-2022/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpoutontpb.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpoutontpb.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://gpoutontpb.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpoutontpb.ru/abiturientam/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://gpoutontpb.ru/platnye-obrazovatelnye-uslugi/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://gpoutontpb.ru/wp-content/uploads/2021/04/polozhenie-o-priemnoj-komissii.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "http://gpoutontpb.ru/wp-content/uploads/2021/04/polozhenie-ob-organizacii-platnyh-obrazovatelnyh-uslug-v-gpou-to-ntpb.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "http://gpoutontpb.ru/wp-content/uploads/2021/05/dogovor-o-platnyh-uslugah.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 4,
+        "no-scoped-facts": 2,
+        "scan-or-no-text": 1
+      }
+    },
+    {
+      "shortInst": "НМК им. Глинки",
+      "opened": 5,
+      "attempts": [
+        {
+          "url": "https://glinkacollege.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://glinkacollege.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://glinkacollege.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.glinkacollege.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://glinkacollege.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://www.glinkacollege.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://glinkacollege.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://glinkacollege.ru/",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2
+      }
+    },
+    {
+      "shortInst": "УОРТО",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/sveden/education/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/abitur/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/priem/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/sveden/paid_edu/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/sveden/vacant/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://xn--71-emcin.xn--p1ai/",
+          "result": "robots-unavailable: robots-redirect"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: robots-redirect": 6
+      }
+    },
+    {
+      "shortInst": "ЩПК",
+      "opened": 6,
+      "attempts": [
+        {
+          "url": "https://www.schpk.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.schpk.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.schpk.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.schpk.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.schpk.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://schpk.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/index/platnye_obrazovatelnye_uslugi/0-88",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/index/abiturientam/0-4",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/abiturientam/cy3qp0nnxt0i3onrpnqx65v18bqdf6wz.pdf",
+          "result": "multi-institution-document",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/abiturientam/pamjatka_dlja_abiturientov.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/Nez_ocenka/uslovija_priema_na_obuchenie_po_dogovoram_ob_okaza.docx",
+          "result": "unsupported-content"
+        },
+        {
+          "url": "https://schpk.ru/polozhenie_gou_spo_to_shhpk_o_platnykh_obrazovatel.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://schpk.ru/Nez_ocenka/dogovor_na_plat.uslugi.doc",
+          "result": "HTTP 404"
+        }
+      ],
+      "issues": {
+        "HTTP 404": 6,
+        "multi-institution-document": 1,
+        "no-scoped-facts": 1,
+        "unsupported-content": 1,
+        "scan-or-no-text": 1
+      }
+    },
+    {
+      "shortInst": "ТЭК",
+      "opened": 1,
+      "attempts": [
+        {
+          "url": "https://tulatek.ru/sveden/education/",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://tulatek.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tulatek.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulatek.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tulatek.ru/sveden/paid_edu/",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://tulatek.ru/sveden/vacant/",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://tulatek.ru/",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://tulatek.ru/sveden/paid_edu",
+          "result": "redirect-outside-registry"
+        }
+      ],
+      "issues": {
+        "redirect-outside-registry": 5,
+        "HTTP 404": 2
+      }
+    },
+    {
+      "shortInst": "Крапивенский ЛХТ",
+      "opened": 0,
+      "attempts": [],
+      "issues": {}
+    },
+    {
+      "shortInst": "ДПК",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://politehdon.ru/sveden/education/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://politehdon.ru/abitur/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://politehdon.ru/priem/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://politehdon.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://politehdon.ru/sveden/vacant/",
+          "result": "robots-unavailable: robots-redirect"
+        },
+        {
+          "url": "https://politehdon.ru/",
+          "result": "robots-unavailable: robots-redirect"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: robots-redirect": 6
+      }
+    },
+    {
+      "shortInst": "ДКИТ",
+      "opened": 0,
+      "attempts": [],
+      "issues": {}
+    },
+    {
+      "shortInst": "УПК",
+      "opened": 9,
+      "attempts": [
+        {
+          "url": "https://utk71.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://utk71.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://utk71.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/abiturientam",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/sveden/paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/sveden1/Platnye_uslugi/Pravila_Platnye_uslugi_2024.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://utk71.ru/abiturientam/rejting",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "no-scoped-facts": 1
+      }
+    },
+    {
+      "shortInst": "УЖТ (ПГУПС)",
+      "opened": 9,
+      "attempts": [
+        {
+          "url": "https://uzlovaya.pgups.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/sveden/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/priem/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/edu_cost/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/edu_cost/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/prikaz-o-zachislenii/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/prikaz-o-zachislenii/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/abitur/priem/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/file/abiturient/2026/byudzhet_ofo.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/file/abiturient/2026/vnebyudzhet_ofo.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/sveden/paid_edu/dogovor-obrazets.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/sveden/paid_edu/pravila_okazaniya_platnyh_obrazovatelnyh_uslug_v_universitete.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/sveden/paid_edu/prikaz_o_vnesenii_izmeneniy_v_pravila_okazaniya_platnyh_obrazovatelnyh.pdf",
+          "result": "robots-disallowed"
+        },
+        {
+          "url": "https://uzlovaya.pgups.ru/wp-content/uploads/sveden/paid_edu/pravila_okazaniya_platnyh_obrazovatelnyh_uslug.pdf",
+          "result": "robots-disallowed"
+        }
+      ],
+      "issues": {
+        "robots-disallowed": 6
+      }
+    },
+    {
+      "shortInst": "ТЖТ им. Сафонова",
+      "opened": 4,
+      "attempts": [
+        {
+          "url": "https://tzht.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://tzht.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tzht.ru/entrant/1-abiturientu.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tzht.ru/entrant/9-reiting-abiturientov.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://tzht.ru/entrant",
+          "result": "html",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 6
+      }
+    },
+    {
+      "shortInst": "АХТТ",
+      "opened": 10,
+      "attempts": [
+        {
+          "url": "https://ahtt.com.ru/svedeniya-ob-oo.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ahtt.com.ru/abiturientam.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/priemnaya-komissiya.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ahtt.com.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://ahtt.com.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/platnii_obrazovatelnii_uslugi.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/abiturientam.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/priemnaya-komissiya.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/wp-content/uploads/2021/02/01-polozhenie-o-priemnoj-komissii.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/wp-content/uploads/2021/02/plan-raboty-pk_2026g.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/wp-content/uploads/2021/02/cy3qp0nnxt0i3onrpnqx65v18bqdf6wz.pdf",
+          "result": "multi-institution-document",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/wp-content/uploads/2021/02/04-pravila-okazaniya-platnyh-obrazovatelnyh-uslug.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://ahtt.com.ru/wp-content/uploads/2021/02/05_polozhenie_o_platnyh_obrazovatelnyh_uslugah_i_inoj_prinosyashhej.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 3,
+        "no-scoped-facts": 4,
+        "multi-institution-document": 1
+      }
+    },
+    {
+      "shortInst": "АМТ",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://aleksin-amt.ru/abitur/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://aleksin-amt.ru/priem/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://aleksin-amt.ru/sveden/education/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://aleksin-amt.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://aleksin-amt.ru/sveden/vacant/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://aleksin-amt.ru/",
+          "result": "robots-unavailable: ConnectError"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: ConnectError": 6
+      }
+    },
+    {
+      "shortInst": "БПК",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://bpk.com.ru/sveden/education/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://bpk.com.ru/abitur/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://bpk.com.ru/priem/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://bpk.com.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://bpk.com.ru/sveden/vacant/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://bpk.com.ru/",
+          "result": "robots-unavailable: ConnectError"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: ConnectError": 6
+      }
+    },
+    {
+      "shortInst": "СХК «Богородицкий»",
+      "opened": 10,
+      "attempts": [
+        {
+          "url": "https://sxkb.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://sxkb.ru/sveden/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.sxkb.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.sxkb.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.sxkb.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.sxkb.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://www.sxkb.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://sxkb.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/about/plat_uslugi/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/kontrolnye-tsifry-priema.php",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/reyting-srednego-balla-abiturientov/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/abiturienty-rekomendovannye-k-zachisleniyu.php",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/usloviya-priema-na-obuchenie-po-dogovoram-ob-okazanii-platnykh-obrazovatelnykh-uslug.php",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/entrant/dopolnitelnoe-obrazovanie/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/upload/864_прил%201.pdf",
+          "result": "file-too-large"
+        },
+        {
+          "url": "https://sxkb.ru/upload/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B5%20%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%B8%20%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B8%20%D0%B8%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%B8%D0%BD%D0%BE%D1%81%D1%8F%D1%89%D0%B5%D0%B9%20%D0%B4%D0%BE%D1%85%D0%BE%D0%B4%20%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://sxkb.ru/upload/%D0%98%D0%B7%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%B2%20%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BE%D0%B1%20%D0%BE%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B8%20%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D1%85%20%D0%BE%D0%B1%D1%80%D0%B0%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D1%85%20%D1%83%D1%81%D0%BB%D1%83%D0%B3%20%D0%B2%20%D0%93%D0%9F%D0%9E%D0%A3%20%D0%A2%D0%9E%20%D0%A1%D0%A5%D0%9A%D0%91.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 7,
+        "file-too-large": 1,
+        "no-scoped-facts": 1,
+        "scan-or-no-text": 1
+      }
+    },
+    {
+      "shortInst": "БМТ",
+      "opened": 8,
+      "attempts": [
+        {
+          "url": "https://www.bolohovomt.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/sveden/education/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/sveden/paid_edu/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/sveden/vacant/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://bolohovomt.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://bolohovomt.ru/index.php?do=static&page=paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://bolohovomt.ru/kzp.html",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "http://bolohovomt.ru/doc/priem_komissiya.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "http://bolohovomt.ru/doc/grafic.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        },
+        {
+          "url": "https://bolohovomt.ru/polozeniya/Положение_о порядке_оказания_платных_ОУ_подписано.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "http://bolohovomt.ru/polozeniya/Договор об оказании платных образовательных услуг.pdf",
+          "result": "scan-or-no-text",
+          "facts": 0
+        },
+        {
+          "url": "https://bolohovomt.ru/priem/%D0%9F%D1%80%D0%B8%D0%B5%D0%BC_2026.pdf",
+          "result": "no-scoped-facts",
+          "facts": 0
+        }
+      ],
+      "issues": {
+        "HTTP 404": 6,
+        "scan-or-no-text": 3,
+        "no-scoped-facts": 1
+      }
+    },
+    {
+      "shortInst": "ЕХТТ",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/sveden/education/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/sveden/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/abitur/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/priem/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/sveden/paid_edu/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/sveden/vacant/",
+          "result": "HTTP 503"
+        },
+        {
+          "url": "https://xn--e1a0aak.xn--p1ai/",
+          "result": "HTTP 503"
+        }
+      ],
+      "issues": {
+        "HTTP 503": 7
+      }
+    },
+    {
+      "shortInst": "ЯТТ",
+      "opened": 6,
+      "attempts": [
+        {
+          "url": "https://jatt.edusite.ru/sveden/education/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/abitur/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://jatt.edusite.ru/priem/",
+          "result": "HTTP 404"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/paid_edu/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/vacant/",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/paid_edu",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/2ffbedcdd0c1b2beddbe2abfb8989f9c.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/788c25408d3136dcb0b5c7ad73770a4a.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/bde093c0328697b5623a653959eb8399.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/f9741cd54be1b8996f33420381bc964e.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/11e9eb386031b0a4be7e2e25247af2b3.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/c36bd257c443ed5317714a03d5509066.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/7201c0dfa753dc0e851ea1f5fb7d7617.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/4729143a5d6f7ea7d0bc2500610a5972.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/ee9ce4b6949d3e1ed2b7c6c25572c0ef.doc",
+          "result": "redirect-outside-registry"
+        },
+        {
+          "url": "https://jatt.edusite.ru/magicpage.html?page=52521",
+          "result": "html",
+          "facts": 0
+        },
+        {
+          "url": "https://jatt.edusite.ru/sveden/files/088a0de94034f51ae19e59a12a88868d.docx",
+          "result": "redirect-outside-registry"
+        }
+      ],
+      "issues": {
+        "HTTP 404": 2,
+        "redirect-outside-registry": 10
+      }
+    },
+    {
+      "shortInst": "ЧППК",
+      "opened": 0,
+      "attempts": [
+        {
+          "url": "https://www.chernppk.ru/abitur/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.chernppk.ru/priem/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.chernppk.ru/sveden/education/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.chernppk.ru/sveden/paid_edu/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.chernppk.ru/sveden/vacant/",
+          "result": "robots-unavailable: ConnectError"
+        },
+        {
+          "url": "https://www.chernppk.ru/",
+          "result": "robots-unavailable: ConnectError"
+        }
+      ],
+      "issues": {
+        "robots-unavailable: ConnectError": 6
+      }
+    }
+  ],
+  "linkCheck": {
+    "checked": 677,
+    "nulled": 12,
+    "audit": "data/link-audit.json"
+  }
+}

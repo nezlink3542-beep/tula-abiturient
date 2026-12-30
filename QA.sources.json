@@ -1,0 +1,58 @@
+{
+  "campaignYear": 2026,
+  "checkedAt": "2026-12-27T10:35:02-05:00",
+  "catalogue": 471,
+  "sourceRegistryRecords": 45,
+  "sourceRecordsOpened": 22,
+  "recordsWithSomeFacts": 272,
+  "recordsWithoutFigures": 199,
+  "institutionsWithSomeFacts": 28,
+  "distinctHtmlPagesParsed": 199,
+  "fieldsAcrossDistinctVariants": {
+    "budgetSeats": 304,
+    "paidSeats": 188,
+    "tuitionPerYear": 109,
+    "minScoreBudget": 5,
+    "minGpaBudget": 9
+  },
+  "regionalOrder": {
+    "url": "https://tkptis.tula.su/docs/reception/kcp.pdf",
+    "pages": "7–17",
+    "samePdfDigest": true,
+    "reviewedValues": 157
+  },
+  "checkedExamples": [
+    {
+      "name": "ТулГУ, 31.05.01, очная",
+      "url": "https://tulsu.ru/programs/31.05.01",
+      "budgetSeats": 139,
+      "paidSeats": 161,
+      "tuitionPerYear": 245000,
+      "minScoreBudget": null
+    },
+    {
+      "name": "Тульский филиал Финуниверситета, 38.03.01, очная",
+      "url": "https://www.fa.ru/tula/for-applicants/priyemka/statistika-priema/",
+      "year": 2025,
+      "minScoreBudget": 242
+    },
+    {
+      "name": "Колледж Мосина, 15.02.09, очная после 9 класса",
+      "url": "https://abitur71.tsu.tula.ru/college-programmes/additivnye-tehnologii",
+      "scoreYear": 2025,
+      "minGpaBudget": 4.3
+    },
+    {
+      "name": "ТСХК им. И. С. Ефанова, заочная с ДОТ",
+      "url": "https://tchk071.ru/wp-content/kontent/ПРИЕМНАЯ%20КОМИССИЯ/КЦП%20%20Заочное%20отделение%202026.pdf",
+      "year": 2026,
+      "readActualPdfBytes": true,
+      "tuitionPerYear": 40000
+    }
+  ],
+  "limitations": [
+    "Прямой запрос разделов ТГПУ из среды возвращал 503; показатели сверены по опубликованной официальной PDF-таблице по профилям.",
+    "У 57 проверенных карточек ТулГУ заголовок проходного балла за 2025 год пуст; минимумы ЕГЭ не использованы.",
+    "Страницы, закрытые для автоматического доступа, и сканы без однозначного текстового слоя не экстраполировались. Цифры пригодны только для подписанной кампании и варианта."
+  ]
+}
